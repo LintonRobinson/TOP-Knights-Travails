@@ -4,6 +4,10 @@ class Graph {
     constructor() {
         this.adjacencyList = [];
     };
+
+    addVertex(data) {
+       this.adjacencyList.push(new Vertex(data));
+    };
 };
 
 
